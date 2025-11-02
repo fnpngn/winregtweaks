@@ -12,21 +12,21 @@ Makes it so that you don't have to show more options every time, defaulting to t
    
    
 # SetHilightColor
-Set your explorer selection and highlight color to a custom RGB value.
-Default value is hot pink
-Open in Notepad++ or Right Click -> Preview to modify the color
+Set your explorer selection and highlight color to a custom RGB value.  
+Default value is hot pink  
+Open in Notepad++ or Right Click -> Preview to modify the color  
 ![](Screenshots/SetHilightColor.png)   
 
 If you are using **Windows 11** and "Lock" or "Sleep" then the coloring can revert to default blue when you relog until you restart your PC again. No fix for that.
-- You need to fully **restart** for changes to apply correctly
+You need to fully **restart** for changes to apply correctly
 <details>
   <summary>Some color values (click to show)</summary>
   	<ul>
-		<li> `80 80 80` is gray </li>
-		<li> `128 0 0` is tame red </li>
-		<li> `0 128 0` is tame green </li>
-		<li> `0 0 128` is tame blue </li>
-		<li> `0 128 128` is teal </li>
+		<li> 80 80 80 is gray </li>
+		<li> 128 0 0 is tame red </li>
+		<li> 0 128 0 is tame green </li>
+		<li> 0 0 128 is tame blue </li>
+		<li> 0 128 128 is teal </li>
 	</ul>
 	I use gray
 </details>   
