@@ -1,0 +1,10 @@
+Windows Registry Editor Version 5.00
+
+; Sets explorer/desktop highlight color to 133 0 33 (pink)
+[HKEY_CURRENT_USER\Control Panel\Colors]
+"Hilight"="133 0 33"
+"HotTrackingColor"="133 0 33"
+
+
+; this is disabled. Remove ; from the next line to apply letter color when hilighted
+;"HilightText"="0 255 128"

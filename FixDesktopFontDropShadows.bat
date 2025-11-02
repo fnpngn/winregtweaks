@@ -1,0 +1,1 @@
+powershell -command "gps explorer | spps"
