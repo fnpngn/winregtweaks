@@ -4,6 +4,7 @@ Simple windows registry tweaks I use
 2. [Set custom hilight color](#sethilightcolor)
 3. [Open directory inside {IDE}](#opendirectoryincontextmenuitem)
 4. [Fix font drop shadows](#fix-desktop-font-drop-shadows)
+5. [Disable Automatic Updates forever](#disable-windows-updates)
 
 # Win11AlwaysShowExtendedContextMenu
 Enable/Disable Windows 10 style context menu IN WINDOWS 11   
@@ -80,3 +81,9 @@ The option itself is located under Start Menu -> Advanced System Settings -> Per
 ![](Screenshots/FontShadowDisabled.png)   
 
 ![](Screenshots/DisableFontShadows.png)
+   
+    
+# Disable Windows Updates
+Disables windows updates forever instead of a fixed timeout.   
+Use the _Undo file to re-enable.    
+Reboot to apply.
